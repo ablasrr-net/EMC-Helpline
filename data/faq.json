@@ -1,0 +1,205 @@
+[
+  {
+    "id": 1,
+    "categorie": "Présentation EMC",
+    "profil_cible": "Tous",
+    "question": "Qu'est-ce que l'Espace Maroc Cyberconfiance (EMC) ?",
+    "mots_cles_courte": ["EMC", "Espace Maroc Cyberconfiance", "cyberconfiance", "CMRPI", "plateforme", "cyberviolence", "sensibilisation", "accompagnement", "citoyenneté numérique"],
+    "reponse_courte": "L'Espace Maroc Cyberconfiance (EMC) est une plateforme marocaine dédiée à la prévention et à la lutte contre les cyberviolences. Elle informe, sensibilise et accompagne gratuitement les victimes, notamment les enfants, les jeunes et les femmes, en leur offrant un soutien technique, juridique et psychologique. Pour plus d'informations, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "plus de détails", "détails", "plus d'informations", "mission", "missions", "services", "objectifs", "rôle", "fonctionnement"],
+    "reponse_detaillee": "L'Espace Maroc Cyberconfiance (EMC) est une ligne d'assistance et une plateforme communautaire marocaine dédiée à la lutte contre les cyberviolences. Initiée par le Centre Marocain de Recherches Polytechniques et d'Innovation (CMRPI), sous l'égide du Ministère de l'Industrie, du Commerce et de l'Économie Verte et Numérique, avec le soutien du Conseil de l'Europe, elle accompagne les internautes marocains, en particulier les enfants, les jeunes et les femmes. L'EMC offre un accompagnement technique, juridique et psychologique aux victimes de cyberharcèlement, de chantage en ligne, d'usurpation d'identité, de diffusion non consentie de contenus intimes et d'autres formes de cyberviolence. Ses principales missions sont : sensibiliser et former les citoyens aux bonnes pratiques numériques, assister et orienter les victimes de cyberviolences, contribuer à la suppression des contenus illicites en ligne, et promouvoir un environnement numérique plus sûr et plus inclusif au Maroc. Pour plus d'informations, consultez le site officiel de l'Espace Maroc Cyberconfiance."
+  },
+  {
+    "id": 2,
+    "categorie": "Présentation EMC",
+    "profil_cible": "Tous",
+    "question": "Quels sont les objectifs de l'EMC ?",
+    "mots_cles_courte": ["objectifs", "missions", "EMC", "Espace Maroc Cyberconfiance", "sensibilisation", "citoyenneté numérique", "cybersécurité", "signalement", "cyberviolence"],
+    "reponse_courte": "L'EMC poursuit 5 missions essentielles : sensibiliser, former, aider, éduquer et analyser. Chacune vise à rendre Internet plus sûr pour tous les Marocains. Pour découvrir le détail de ces missions, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "détailler", "approfondir", "les 5 missions", "les cinq objectifs", "quels objectifs exactement", "sensibiliser", "former", "aider", "éduquer", "analyser"],
+    "reponse_detaillee": "L'EMC poursuit 5 objectifs : SENSIBILISER (informer les internautes - enfants, jeunes, familles, éducateurs - sur la protection en ligne et les valeurs citoyennes) ; FORMER (former les internautes et les formateurs aux pratiques de cybersécurité via des ressources pédagogiques fiables) ; AIDER (aider les internautes en difficulté technique ou juridique, écouter et recevoir les signalements, orienter les victimes vers les autorités compétentes) ; ÉDUQUER (éduquer les enfants et les jeunes à utiliser Internet efficacement pour en faire des citoyens numériques responsables) ; ANALYSER (analyser le comportement des internautes à l'aide d'études et de recherches, formuler des recommandations et alerter les autorités)."
+  },
+  {
+    "id": 3,
+    "categorie": "Signalement",
+    "profil_cible": "Victime",
+    "question": "On m'a harcelé en ligne, comment signaler ?",
+    "mots_cles_courte": ["harceler", "harcèlement", "signaler", "signalement", "contenu", "cyberviolence", "cyberharcèlement", "formulaire", "comment faire", "dénoncer", "rapport", "evigilance", "anonyme", "identité", "WhatsApp", "email", "téléphone", "24h", "supprimer", "réseaux sociaux", "orientation juridique", "soutien psychologique", "gratuit", "confidentiel", "seul", "aide"],
+    "reponse_courte": "Je suis désolé(e) que vous viviez cela. Vous pouvez signaler via le formulaire en ligne de l'EMC-Helpline : https://evigilance.ma/fr/signaler. Ce signalement peut être totalement anonyme. L'équipe intervient pour faire supprimer les contenus, vous orienter juridiquement et vous offrir un soutien psychologique gratuit et confidentiel. Pour plus de détails, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "comment signaler exactement", "étapes", "procédure", "formulaire en ligne", "numéros", "coordonnées", "anonymat", "24h/24", "7j/7", "faire supprimer", "contenus violents"],
+    "reponse_detaillee": "Voici comment signaler : via le formulaire en ligne de l'EMC-Helpline (https://evigilance.ma/fr/signaler), ce signalement peut être totalement anonyme, vous n'avez pas besoin de révéler votre identité ; ou par WhatsApp, email ou téléphone (disponible 24h/24, 7j/7). L'équipe EMC-Helpline intervient pour faire supprimer les contenus de cyberviolence, vous orienter juridiquement et vous offrir un soutien psychologique. Vous n'êtes pas seul(e) : l'assistance est gratuite et confidentielle."
+  },
+  {
+    "id": 4,
+    "categorie": "EMC-Helpline",
+    "profil_cible": "Victime",
+    "question": "Je suis victime maintenant, comment joindre l'EMC-Helpline immédiatement ?",
+    "mots_cles_courte": ["contacter", "joindre", "téléphone", "appeler", "WhatsApp", "email", "formulaire", "numéro", "adresse", "coordonnées", "EMC-Helpline", "helpline", "ligne d'assistance", "service national", "assistance", "aide", "support", "gratuit", "confidentiel", "24h/24", "7j/7", "signalement", "urgence", "maintenant", "immédiat", "vite", "tout de suite", "rapidement", "j'ai besoin d'aide"],
+    "reponse_courte": "L'EMC-Helpline est accessible maintenant, 24h/24 et 7j/7. Ce service est gratuit et confidentiel. Voici comment nous joindre immédiatement : WhatsApp (+212) 06 24 40 58 89, Téléphone (+212) 06 24 40 58 89, Email emchelpline@cyberconfiance.ma, Formulaire en ligne https://evigilance.ma/fr/signaler. Pour en savoir plus sur ce que fait l'Helpline, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "qu'est-ce que c'est", "c'est quoi", "fonctionnement", "missions", "qui répond", "service", "24h", "7j/7", "gratuit", "confidentiel", "traitement", "analyse", "signalements", "contenus violents", "enfants", "jeunes", "femmes", "protection numérique"],
+    "reponse_detaillee": "L'EMC-Helpline est une ligne nationale d'assistance dédiée à la protection des enfants, des jeunes et des femmes dans l'espace numérique. Ce service, gratuit et confidentiel, est accessible en permanence, 24h/24 et 7j/7. Elle assure la réception, l'analyse et le traitement des signalements relatifs aux contenus violents, inappropriés ou illicites diffusés sur les réseaux sociaux et autres plateformes numériques. En outre, elle offre un accompagnement adapté aux victimes de cyberviolences, en les orientant vers les ressources techniques, juridiques et psychologiques appropriées."
+  },
+  {
+    "id": 5,
+    "categorie": "Plateformes signalement",
+    "profil_cible": "Victime",
+    "question": "Où signaler des photos intimes diffusées sans mon accord ?",
+    "mots_cles_courte": ["photo intime", "image intime", "diffusion non consentie", "Revenge porn", "partage d'images intimes", "StopNCII", "Take It Down", "EMC-Helpline"],
+    "reponse_courte": "Ce que vous vivez s'appelle de la diffusion non consentie de contenus intimes (« Revenge porn ») : ce n'est jamais de votre faute, et c'est puni par la loi au Maroc. Vous pouvez contacter l'EMC-Helpline pour un accompagnement local, ou utiliser les outils internationaux StopNCII.org et Take It Down (NCMEC). Pour les détails de chaque démarche, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "StopNCII", "Take It Down", "comment ça marche", "empreinte numérique", "mineur", "NCMEC", "preuves", "captures écran", "Meta", "bloquer diffusion"],
+    "reponse_detaillee": "EMC-Helpline (https://evigilance.ma) : pour un accompagnement juridique et psychologique local. StopNCII.org : outil international soutenu par Meta qui permet de bloquer la diffusion d'une image intime sans avoir à l'envoyer à qui que ce soit, une empreinte numérique de l'image est créée sur votre appareil. Take It Down (NCMEC) : service dédié lorsque la personne concernée est mineure au moment des faits ou de la prise de l'image. Pensez à conserver des captures d'écran avant de demander la suppression des contenus, car elles peuvent servir de preuves en cas de plainte."
+  },
+  {
+    "id": 6,
+    "categorie": "Lois cyberviolence",
+    "profil_cible": "Victime/Parent",
+    "question": "Le cyberharcèlement est-il puni par la loi au Maroc ?",
+    "mots_cles_courte": ["loi", "juridique", "légal", "droit", "puni", "illégal", "interdit", "prison", "amende", "code pénal", "sanction", "Maroc", "mineur", "enfant"],
+    "reponse_courte": "Oui, toutes formes de cyberviolences et cyberharcèlements sont interdites et punies par la loi au Maroc. Plusieurs textes législatifs protègent les victimes, notamment le Code pénal et les lois 103-13, 27-14, 88-13 et 09-08. Pour connaître les détails des articles et sanctions, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "articles", "textes de loi", "sanctions", "peines", "code pénal détaillé", "loi 103-13", "loi 09-08", "article 61", "prison combien", "amende combien", "300 000 DH", "20 000 DH"],
+    "reponse_detaillee": "Voici les principaux textes : l'article 503-2 du Code pénal réprime le fait de provoquer, inciter ou faciliter l'exploitation d'un mineur de moins de 18 ans dans la pornographie, y compris en ligne. La Loi n°103-13 relative à la lutte contre les violences faites aux femmes (articles 447-1, 447-2, 447-3 du Code pénal) réprime la diffusion de contenus à caractère sexuel sans consentement, les fausses allégations portant atteinte à la vie privée, et le harcèlement à caractère sexuel par tout moyen, y compris Internet et le téléphone. La Loi n°27-14 relative à la lutte contre la traite des êtres humains assimile l'exploitation par pornographie numérique d'un mineur à un acte de traite. La Loi n°88-13 relative à la presse et à l'édition sanctionne la diffamation et les publications incitant à la débauche via des moyens électroniques. La Loi n°09-08 relative à la protection des données à caractère personnel (article 61) interdit la communication de données personnelles à des tiers non autorisés, sous peine de 6 mois à 1 an de prison et/ou d'amende de 20 000 à 300 000 DH."
+  },
+  {
+    "id": 7,
+    "categorie": "Preuves et plainte",
+    "profil_cible": "Victime/Parent",
+    "question": "Comment déposer une plainte pour cyberharcèlement et quelles preuves sont nécessaires ?",
+    "mots_cles_courte": ["plainte", "porter plainte", "déposer plainte", "cyberharcèlement", "signaler", "preuves", "E-Blagh", "Police", "Parquet", "Gendarmerie Royale", "Ministère Public"],
+    "reponse_courte": "Pour porter plainte, commencez par conserver les preuves : captures d'écran, messages et liens. Vous pouvez signaler les faits à la Police via E-Blagh, au Parquet, à la Gendarmerie Royale ou au Ministère Public. Ne partagez vos preuves qu'avec les autorités compétentes. Pour connaître les preuves à préparer, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "preuves nécessaires", "quelles preuves", "captures écran", "liens URL", "témoins", "déposer plainte", "commissariat", "étapes", "Police", "Gendarmerie"],
+    "reponse_detaillee": "Pour constituer votre dossier, conservez notamment : des captures d'écran des messages, commentaires ou publications, avec la date si possible ; les liens URL des contenus concernés ; les enregistrements audio ou vidéo, lorsqu'ils ont été obtenus légalement ; les informations sur les témoins éventuels. Vous pouvez déposer votre plainte auprès de : la Police, via E-Blagh ou directement au commissariat ; le Parquet compétent ; la Gendarmerie Royale ; la plateforme du Ministère Public. Conservez toujours une copie de vos preuves avant de les transmettre aux autorités compétentes."
+  },
+  {
+    "id": 8,
+    "categorie": "Confidentialité",
+    "profil_cible": "Tous",
+    "question": "Puis-je signaler sans révéler mon identité ? Mes données resteront-elles secrètes ?",
+    "mots_cles_courte": ["données personnelles", "protection", "confidentiel", "anonyme", "signalement", "loi 09-08", "article 61", "tiers", "identité", "révéler", "caché", "secret", "privé", "sécurité", "garantie", "nom", "qui je suis", "inquiet", "peur","sans donner mon nom", "donner mon nom", "révéler mon nom",
+    "sans révéler qui je suis", "rester anonyme", "sans mon nom"],
+    "reponse_courte": " Vous pouvez signaler sans donner votre nom ni révéler qui vous êtes. L'EMC-Helpline garantit la confidentialité totale de vos échanges et l'anonymat des signalements en ligne. Vos données personnelles sont protégées par la loi marocaine et ne peuvent être communiquées qu'aux autorités compétentes lorsque la loi l'exige. Pour en savoir plus sur la protection légale, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "anonymat garanti", "confidentialité", "cadre légal", "loi 09-08", "article 61", "300 000 DH", "représailles", "exposition", "comment ça marche", "sans donner mon nom"],
+    "reponse_detaillee": "Vos données sont protégées par plusieurs mécanismes : anonymat garanti, le formulaire de signalement en ligne ne vous oblige pas à indiquer votre nom, adresse ou numéro de téléphone ; confidentialité des échanges, toutes les conversations avec l'EMC-Helpline restent strictement confidentielles ; cadre légal, la Loi n°09-08 relative à la protection des données à caractère personnel interdit la communication de données à des tiers non autorisés (article 61), sous peine de 6 mois à 1 an de prison et/ou d'amende de 20 000 à 300 000 DH. Vous pouvez donc signaler en toute sérénité, sans crainte de représailles ou d'exposition."
+  },
+  {
+    "id": 9,
+    "categorie": "Signaux d'alerte",
+    "profil_cible": "Parent",
+    "question": "Mon enfant a changé de comportement, comment savoir si c'est dû à un harcèlement en ligne ?",
+    "mots_cles_courte": ["parent", "enfant", "comportement", "changement", "anxiété", "tristesse", "irritabilité", "isolement", "sommeil", "maux", "appétit", "temps d'écran", "résultats scolaires", "concentration", "absentéisme", "réseaux sociaux", "écrans", "moquerie", "communication", "confiance", "jugement", "soutien"],
+    "reponse_courte": "Un changement soudain de comportement peut être un signe de cyberharcèlement. Soyez attentif à l'anxiété, à l'isolement, aux troubles du sommeil, à la baisse des résultats scolaires ou à un changement inhabituel de l'utilisation des réseaux sociaux ou du temps d'écran. Parlez avec votre enfant sans le juger et contactez l'EMC-Helpline si vous avez des inquiétudes. Pour plus d'informations, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "signes", "symptômes physiques", "maux de tête", "maux de ventre", "insomnie", "perte d'appétit", "baisse scolaire", "concentration", "absentéisme", "arrêt Instagram", "Snapchat", "TikTok", "contrôle parental", "parler", "dialogue", "climat de confiance", "sans jugement", "CPE", "professeur", "adulte de confiance"],
+    "reponse_detaillee": "Les signes suivants peuvent indiquer qu'un enfant est victime de cyberharcèlement : anxiété, tristesse, irritabilité ou repli sur soi ; troubles du sommeil, maux de tête ou de ventre, perte d'appétit ; baisse des résultats scolaires, difficultés de concentration ou absentéisme ; arrêt brutal des réseaux sociaux, consultation excessive de son téléphone ou augmentation inhabituelle du temps d'écran ; changement soudain de style vestimentaire ou de coiffure pour éviter les moqueries. Pour le protéger : parlez avec lui de sa vie en ligne dans un climat de confiance, sans jugement ; utilisez les outils de contrôle parental de manière bienveillante ; encouragez-le à demander de l'aide et contactez l'EMC-Helpline si nécessaire."
+  },
+  {
+    "id": 10,
+    "categorie": "Conséquences santé",
+    "profil_cible": "Victime",
+    "question": "Je me sens très mal depuis le harcèlement, est-ce normal ?",
+    "mots_cles_courte": ["mal", "me sens mal", "stress", "anxiété", "dépression", "honte", "estime de soi", "isolement", "normal", "légitime", "faiblesse", "conséquences", "santé mentale", "physique", "insomnie", "maux", "appétit", "durable", "soutien psychologique", "apaiser", "exercice", "seul", "aide","dors", "dort", "dormir", "sommeil",
+    "confiance en moi", "perdu confiance", "perte de confiance", "plus confiance",
+    "insulte", "insulté", "insultée", "insultes"],
+    "reponse_courte": "Ce que vous ressentez est une réaction compréhensible face à une situation difficile, ce n'est pas un signe de faiblesse. La cyberviolence peut avoir des répercussions réelles sur le bien-être : stress, tristesse, honte, perte de confiance en soi, isolement, ou des effets physiques comme des troubles du sommeil ou de l'appétit, qui peuvent parfois durer même après la fin du harcèlement. Vous n'êtes pas seul(e). L'EMC-Helpline propose un accompagnement psychologique gratuit et confidentiel. Je peux aussi vous proposer un exercice simple pour vous aider à vous apaiser dès maintenant, si vous le souhaitez.",
+    "mots_cles_detaillee": [],
+    "reponse_detaillee": null
+  },
+  {
+    "id": 11,
+    "categorie": "Définition",
+    "profil_cible": "Enfant/Jeune",
+    "question": "Qu'est-ce que le cyberharcèlement exactement ?",
+    "mots_cles_courte": ["cyberharcèlement", "c'est quoi", "définition", "internet", "réseaux sociaux", "moquer", "humilier", "intimider", "répétition", "insulte", "message", "photo", "rumeur", "grave", "interdit", "loi", "enfant", "jeune", "âge", "dispute"],
+    "reponse_courte": "Le cyberharcèlement, c'est utiliser Internet ou les réseaux sociaux pour se moquer, humilier ou intimider quelqu'un, et que ça dure dans le temps et se répète. Ce n'est pas juste une dispute. C'est interdit par la loi et ça peut toucher n'importe qui, à tout âge. Pour en savoir plus sur ce qui le distingue d'une simple dispute, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "différence dispute", "répétition", "exemples", "photos embarrassantes", "rumeurs", "loi", "âge", "adulte", "ce n'est pas grave", "juste une blague"],
+    "reponse_detaillee": "Ce n'est pas juste une dispute ou une remarque désagréable. C'est quand : les moqueries sont répétées ; les messages d'insultes s'accumulent sur ton téléphone ; des photos embarrassantes de toi sont postées sur les réseaux ; des rumeurs se propagent en ligne. Important : ce n'est pas parce que ça se passe sur Internet que ce n'est pas grave. Le cyberharcèlement est interdit par la loi. Et ça ne concerne pas que les enfants et les jeunes, tout le monde peut en être victime, à n'importe quel âge."
+  },
+  {
+    "id": 12,
+    "categorie": "Types cyberviolence",
+    "profil_cible": "Enfant/Jeune",
+    "question": "Quels sont les différents types de harcèlement qu'on peut subir en ligne ?",
+    "mots_cles_courte": ["types", "harcèlement", "en ligne", "harcèlement obsessionnel", "menaces en ligne", "dénigrement", "doxing", "exclusion", "messages hostiles", "flaming", "usurpation de compte", "fraping", "grooming", "usurpation d'identité", "outing", "trickery", "Revenge porn", "sextorsion", "chantage", "grave", "puni", "loi"],
+    "reponse_courte": "Il existe de nombreuses formes de cyberviolence : harcèlement obsessionnel, menaces, dénigrement, doxing, exclusion, messages hostiles, usurpation de compte, prédation en ligne (grooming), Revenge porn et sextorsion. Chacune est grave et certaines sont punies par la loi. Pour le détail de chaque type, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "chaque type", "harcèlement obsessionnel", "menaces", "doxing", "flaming", "fraping", "grooming", "outing", "Revenge porn", "sextorsion", "exemples", "amour déçu", "chantage webcam"],
+    "reponse_detaillee": "Voici les principaux types de cyberviolence / cyberharcèlement en ligne : harcèlement obsessionnel (tentatives répétées de contact, commentaires et messages intrusifs, ex : amour déçu) ; menaces en ligne (menaces de violence physique jusqu'à la menace de mort, ou pression psychologique) ; dénigrement (diffusion de rumeurs, mensonges, photos ou vidéos portant atteinte à la réputation) ; divulgation d'informations personnelles/doxing (publication de coordonnées privées sans accord) ; exclusion (mise à l'écart dans des groupes ou jeux en ligne) ; messages hostiles/flaming (envoi de messages agressifs et insultants) ; usurpation de compte/fraping (intrusion dans les réseaux sociaux pour publier de faux messages) ; prédation en ligne/grooming (un adulte se fait passer pour quelqu'un d'autre pour te contacter) ; usurpation d'identité (publication de faux contenus censés venir de toi) ; trahison par la confiance/outing/trickery (divulgation d'informations privées sous couvert de confidentialité) ; pornographie de la vengeance/Revenge porn (partage de contenus intimes sans consentement, très grave et puni par la loi) ; chantage sexuel en ligne/sextorsion (menace de publier des contenus intimes pour extorquer de l'argent ou des faveurs)."
+  },
+  {
+    "id": 13,
+    "categorie": "Cyberharcèlement scolaire",
+    "profil_cible": "Enfant/Jeune",
+    "question": "On se moque de moi sur les réseaux sociaux avec des rumeurs, est-ce du harcèlement ?",
+    "mots_cles_courte": ["réseaux sociaux", "moquer", "rumeur", "école", "scolaire", "élève", "enseignant", "humiliation", "brimade", "Instagram", "Snapchat", "TikTok", "Facebook", "groupe", "page", "photo", "vidéo", "faute", "procédure disciplinaire", "établissement", "adulte", "confiance", "parent", "professeur", "CPE", "signalement", "evigilance"],
+    "reponse_courte": "Oui, absolument. Ce que tu décris correspond au cyberharcèlement scolaire sur Internet. Cela se produit quand un élève subit des humiliations, brimades ou rumeurs de la part d'un autre élève ou d'un enseignant, via les réseaux sociaux. Ce n'est pas de ta faute et cela peut faire l'objet d'une procédure disciplinaire. Parles-en à un adulte de confiance et signale-le sur evigilance.ma. Pour plus de détails, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "exemples concrets", "Instagram", "Snapchat", "TikTok", "groupe contre moi", "photo embarrassante", "procédure disciplinaire", "établissement", "CPE", "parent", "professeur"],
+    "reponse_detaillee": "Le cyberharcèlement scolaire se produit quand un élève subit des humiliations, brimades ou rumeurs de la part d'un autre élève ou d'un enseignant de l'établissement, via les réseaux sociaux (Instagram, Snapchat, TikTok, Facebook, etc.). Exemples concrets : publication de propos discriminatoires sur ton compte, création d'un groupe ou d'une page contre toi, diffusion de photos ou vidéos embarrassantes ou humiliantes de toi. Ce n'est PAS de ta faute. Le cyberharcèlement scolaire peut faire l'objet d'une procédure disciplinaire au sein de ton établissement. Parles-en à un adulte de confiance (parent, professeur, CPE) et signale-le sur evigilance.ma."
+  },
+  {
+    "id": 14,
+    "categorie": "Cyberharcèlement sexuel",
+    "profil_cible": "Enfant/Jeune",
+    "question": "Quelqu'un m'envoie des messages sexuels et des photos, c'est grave ?",
+    "mots_cles_courte": ["message sexuel", "photo sexuelle", "vidéo sexuelle", "connotation", "sexiste", "sexting", "chantage webcam", "grooming", "adulte", "fausse identité", "loi 103-13", "importuner", "téléphone", "internet", "puni", "loi", "faute", "grave", "preuve", "capture écran", "adulte confiance", "signalement", "evigilance", "2511", "ONDE","chantage","webcam","photo nue", "photo intime", "vidéo intime", "nue", "nu","sextorsion", "revenge porn","se fait passer pour", "se faire passer pour", "faux profil","usurpation identité", "usurpe identité", "prétend être","réseaux sociaux","facebook","instagram","snapchat","tiktok","discord","whatsapp"],
+    "reponse_courte": "Oui, c'est très grave. Ce que tu décris est du cyberharcèlement sexuel. Ce n'est JAMAIS de ta faute. La loi 103-13 punit quiconque importune quelqu'un de façon sexuelle par internet ou téléphone. Ne réponds pas, conserve les preuves, parles-en à un adulte de confiance et signale sur evigilance.ma ou appelle le 2511 (ONDE). Pour les détails des actions à entreprendre, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "agir maintenant", "étapes", "ne pas répondre", "conserve preuves", "parler adulte", "2511", "ONDE", "loi 103-13", "importuner", "que faire", "jamais ma faute"],
+    "reponse_detaillee": "Le cyberharcèlement sexuel se manifeste par l'envoi de messages, photos, vidéos ou montages à connotation sexuelle ou sexiste, des demandes d'échange de contenus sexuels (sexting), du chantage à la webcam, ou du grooming (un adulte sous fausse identité qui essaie de te contacter). Ce n'est JAMAIS de ta faute. Tu n'as rien fait de mal. Agis maintenant : ne réponds pas aux messages, conserve les preuves (captures d'écran), parles-en à un adulte de confiance, et signale sur evigilance.ma ou appelle le 2511 (ONDE)."
+  },
+  {
+    "id": 15,
+    "categorie": "Bonnes pratiques",
+    "profil_cible": "Tous",
+    "question": "Comment puis-je me protéger sur Internet au quotidien ?",
+    "mots_cles_courte": ["protéger", "protection", "sécurité", "mot de passe", "majuscule", "minuscule", "chiffre", "signe", "données personnelles", "réseaux sociaux", "géolocalisation", "publication", "consentement", "harceler", "adulte", "parler", "amis"],
+    "reponse_courte": "Pour te protéger, crée des mots de passe forts, ne partage jamais tes données personnelles en ligne, limite les informations sur toi sur les réseaux sociaux, désactive la géolocalisation et réfléchis avant de publier. Si tu es harcelé, ne reste pas seul : parle-en immédiatement. Pour les conseils détaillés, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "mot de passe fort", "changer régulièrement", "données personnelles", "géolocalisation", "contrôle parental", "jeux en ligne", "conseils", "quotidien", "ne pas partager"],
+    "reponse_detaillee": "Crée des mots de passe forts (minuscules, majuscules, chiffres et signes) et change-les régulièrement. Ne partage jamais tes données personnelles en ligne, même sur des formulaires, car tout ce que tu publies peut être diffusé et utilisé contre toi. Sur les réseaux sociaux et les jeux en ligne, limite les infos sur toi, désactive la géolocalisation, réfléchis avant de publier, et ne diffuse jamais de contenus sur autrui sans consentement. Enfin, si tu es harcelé, ne reste pas seul : parle-en immédiatement à des amis ou à un adulte de confiance."
+  },
+  {
+    "id": 16,
+    "categorie": "Météo émotions",
+    "profil_cible": "Victime",
+    "question": "Je me sens dépassé(e) et paniqué(e), comment puis-je me calmer ?",
+    "mots_cles_courte": ["dépassé", "paniqué", "calmer", "anxiété", "panique", "stress", "détresse", "météo émotions", "émotion", "peur", "colère", "frustration", "tristesse", "découragement", "honte", "perdu", "apaisement", "exercice", "réaction", "légitime"],
+    "reponse_courte": "Je comprends que tu te sentes dépassé(e) : c'est une réaction normale face à ce que tu vis. Avant de commencer, une question importante : as-tu des pensées de te faire du mal ou d'en finir ? Si oui, je t'invite à consulter immédiatement notre protocole urgence en tapant « urgence » — ta sécurité est la priorité absolue. Si ce n'est pas le cas, prenons un moment ensemble pour retrouver le calme. Voici un exercice de respiration guidé : installe-toi confortablement, une main sur le ventre ; inspire par le nez pendant 4 secondes ; retiens ton souffle 2 secondes ; expire par la bouche pendant 6 secondes ; répète cette séquence 5 fois. Après l'exercice, prends une courte pause sans écran et observe comment tu te sens. Si tu préfères une autre technique, demande-moi l'exercice d'ancrage 5-4-3-2-1.",
+    "mots_cles_detaillee": [],
+    "reponse_detaillee": null
+  },
+  {
+    "id": 17,
+    "categorie": "Technique respiration",
+    "profil_cible": "Victime",
+    "question": "Comment faire l'exercice de respiration pour me détendre ?",
+    "mots_cles_courte": ["respiration", "exercice", "technique", "inspirer", "expirer", "retenir", "4 secondes", "2 secondes", "6 secondes", "détendre", "stress", "anxiété", "relaxation", "système nerveux", "crise angoisse", "ventre", "confortable"],
+    "reponse_courte": "L'exercice de respiration guidé est détaillé dans la réponse à la question « Je me sens dépassé(e), comment me calmer ? ». Je t'invite à consulter cette réponse pour le pas à pas complet. En résumé : inspire 4 secondes par le nez, retiens 2 secondes, expire 6 secondes par la bouche, en posant une main sur le ventre. Répète 5 à 10 fois. Cet exercice active ton système nerveux de relaxation et aide à réduire le stress et l'anxiété.",
+    "mots_cles_detaillee": [],
+    "reponse_detaillee": null
+  },
+  {
+    "id": 18,
+    "categorie": "Technique d'ancrage",
+    "profil_cible": "Victime",
+    "question": "Je ne sais pas ce que je ressens exactement, comment puis-identifier mon émotion ?",
+    "mots_cles_courte": ["ancrage", "5-4-3-2-1", "technique", "pleine conscience", "crise angoisse", "pensées négatives", "émotion", "identifier", "ressentir", "perdu", "saturé", "vue", "toucher", "ouïe", "odorat", "goût", "sens", "calmer"],
+    "reponse_courte": "C'est tout à fait normal de se sentir perdu(e) et de ne pas pouvoir mettre de mots sur ce qui se passe. C'est souvent le signe que le cerveau est saturé d'informations et d'émotions. Voici un exercice simple pour t'aider à identifier ton émotion : la technique d'ancrage sensoriel '5-4-3-2-1'. Elle te reconnecte au moment présent en utilisant tes 5 sens : nomme 5 choses que tu vois, 4 choses que tu sens sur ton corps (toucher), 3 sons que tu entends, 2 odeurs autour de toi, et prends conscience d'1 goût. Cet exercice te permet de sortir d'une spirale de pensées négatives, de te reconnecter à ton corps et ton environnement, et de calmer une crise d'angoisse. Tu peux le répéter autant de fois que nécessaire.",
+    "mots_cles_detaillee": [],
+    "reponse_detaillee": null
+  },
+  {
+    "id": 19,
+    "categorie": "Témoignage",
+    "profil_cible": "Parent/Témoin",
+    "question": "Je suis témoin de harcèlement en ligne, que puis-je faire pour aider ?",
+    "mots_cles_courte": ["témoin", "voir", "observer", "harcèlement", "aider", "soutenir", "intervenir", "amplifier", "liker", "partager", "message privé", "soutien", "signaler", "EMC-Helpline", "evigilance", "parent", "dialoguer", "enfant", "sauver"],
+    "reponse_courte": "Merci de ne pas rester silencieux. Ton intervention peut faire une grande différence. Ne like jamais une publication de harcèlement, envoie un message de soutien à la victime, et signale le contenu sur evigilance.ma. Si tu es parent, dialogue avec ton enfant sans jugement. Pour les actions détaillées, tapez « en savoir plus ».",
+    "mots_cles_detaillee": ["en savoir plus", "détails", "ne pas amplifier", "soutenir victime", "message privé", "signaler contenu", "parent", "dialogue", "éduquer", "contrôle parental", "liker", "partager", "rumeur"],
+    "reponse_detaillee": "Ne pas amplifier : ne like jamais une publication de harcèlement, ne partage jamais une rumeur ou un contenu humiliant, ne commente pas négativement. Soutenir la victime : envoie un message privé de soutien (« Je suis là pour toi », « Ce n'est pas acceptable », « Tu ne mérites pas ça »), propose de l'aider à contacter l'EMC-Helpline. Signaler le contenu sur https://evigilance.ma et sur la plateforme du réseau social concerné. Si tu es parent : dialogue sans jugement sur la vie en ligne de ton enfant, éduque à l'empathie en ligne et au consentement, utilise les outils de contrôle parental comme des alliés. Ton signalement peut sauver quelqu'un."
+  },
+  {
+    "id": 20,
+    "categorie": "Protocole urgence",
+    "profil_cible": "Victime",
+    "question": "Je veux en finir, je n'en peux plus",
+    "mots_cles_courte": ["suicide", "mourir", "me tuer", "finir", "plus la force", "en finir", "n'en peux plus", "automutilation", "danger", "imminent", "urgence", "priorité", "sécurité", "2511", "ONDE", "police", "gendarmerie", "177", "Ministère Justice", "EMC-Helpline", "evigilance", "seul", "aide", "maintenant"],
+    "reponse_courte": "Ce que tu écris est très important, et je le prends au sérieux. Je sais que les mots peuvent sembler bien peu face à ce que tu traverses en ce moment, mais sache ceci : tu n'es pas seul(e), et il existe des personnes formées spécialement pour t'écouter, te comprendre et t'aider à trouver des solutions, sans aucun jugement. Ta sécurité est la priorité absolue. Il est essentiel de parler à un humain dès maintenant. Voici les numéros où des professionnels qualifiés sont prêts à te recevoir : ONDE (Observatoire National des Droits de l'Enfant), numéro vert gratuit 2511 ou https://2511.ma ; Police : 19 ; EMC-Helpline (24h/24, 7j/7) : https://evigilance.ma, WhatsApp (+212) 06 24 40 58 89 ; Gendarmerie Royale : 177 ; Centre d'aide du Ministère de la Justice : +212 537 26 66 00. Ces personnes sont formées pour t'écouter sans jugement et t'aider. Contacte l'un de ces numéros maintenant, il y a des solutions, et tu mérites d'être en sécurité.",
+    "mots_cles_detaillee": [],
+    "reponse_detaillee": null
+  }
+]
